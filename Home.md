@@ -1,1 +1,1 @@
-Här finns ju en wiki! TestMode
+Här finns ju en wiki! [Bästa länken](www.test.com)
