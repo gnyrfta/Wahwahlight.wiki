@@ -1,1 +1,1 @@
-Här finns ju en wiki! [Bästa länken](www.test.com)
+Här finns ju en wiki! [Bästa länken](Bästa länksidan)
