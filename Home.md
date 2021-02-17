@@ -1,1 +1,1 @@
-Här finns ju en wiki! [Bästa länken](Bästa länksidan)
+Här finns ju en wiki! [Bästa länken](Basta länksidan)
