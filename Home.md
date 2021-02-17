@@ -1,2 +1,1 @@
-Här finns ju en wiki! [Bästa länken](Basta lanksidan)
-[Bästa länken](bästa länksidan)
+Här finns ju en wiki! [testtesttest](test)
